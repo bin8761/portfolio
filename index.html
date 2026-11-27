@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Huu Tri Anh — Backend Developer Fresher (Node.js · TypeScript · AWS)</title>
+<meta name="description" content="Portfolio of Le Huu Tri Anh — Backend Developer Fresher, Software Engineering (HUTECH), AWS First Cloud Journey intern. Node.js, TypeScript, Prisma, Redis/BullMQ and Socket.IO.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Le Huu Tri Anh — Backend Developer Fresher">
+<meta property="og:description" content="Microservices, job queues, realtime and cloud deployment. Projects, AWS internship, skills and contact.">
+<meta name="theme-color" content="#0a0d14">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230a0d14'/><text x='16' y='21' font-family='Arial' font-weight='700' font-size='13' fill='%235eead4' text-anchor='middle'>TA</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Be+Vietnam+Pro:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span></span></div>
+<div class="bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i></div>
+
+<header class="topbar">
+  <a class="brand" href="#top"><span class="brand-mark">TA</span><span class="brand-name">TRI ANH</span></a>
+  <nav class="nav">
+    <a href="#about" data-nav="about"><span lang="en">About</span><span lang="vi">Giới thiệu</span></a>
+    <a href="#work" data-nav="work"><span lang="en">Work</span><span lang="vi">Dự án</span></a>
+    <a href="#skills" data-nav="skills"><span lang="en">Skills</span><span lang="vi">Kỹ năng</span></a>
+    <a href="#experience" data-nav="experience"><span lang="en">Experience</span><span lang="vi">Kinh nghiệm</span></a>
+    <a href="#contact" data-nav="contact"><span lang="en">Contact</span><span lang="vi">Liên hệ</span></a>
+  </nav>
+  <div class="top-actions">
+    <button class="lang" type="button" aria-label="Switch language"><span data-l="en">EN</span><span data-l="vi">VI</span></button>
+    <a class="pill-btn" href="#contact"><span lang="en">Hire me</span><span lang="vi">Liên hệ</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-copy">
+    <p class="prompt"><span class="c-acc">~/tri-anh</span> <span class="c-dim">$</span> whoami</p>
+    <h1 class="hero-name">
+      <span class="line">LÊ HỮU</span>
+      <span class="line outline">TRI ANH</span>
+    </h1>
+    <p class="typed-row"><span class="c-dim">&gt;</span> <span class="typed" data-en="Backend Developer Fresher|Node.js · TypeScript · Prisma|Queues · Realtime · Cloud" data-vi="Backend Developer Fresher|Node.js · TypeScript · Prisma|Hàng đợi · Realtime · Cloud"></span><span class="caret"></span></p>
+    <p class="hero-lead">
+      <span lang="en">I design backends that stay correct under pressure — <b>job queues with retries</b>, <b>realtime channels</b>, <b>signed webhooks</b> — then deploy and document them. Software Engineering @ HUTECH, former <b>AWS First Cloud Journey</b> intern.</span>
+      <span lang="vi">Tôi thiết kế backend chạy đúng cả khi có sự cố — <b>hàng đợi có retry</b>, <b>kênh realtime</b>, <b>webhook có chữ ký</b> — rồi triển khai và viết tài liệu cho chúng. Công nghệ Phần mềm @ HUTECH, từng thực tập <b>AWS First Cloud Journey</b>.</span>
+    </p>
+    <div class="hero-cta">
+      <a class="btn btn-acc" href="#work"><span lang="en">View projects</span><span lang="vi">Xem dự án</span> <span class="arr">→</span></a>
+      <a class="btn btn-ghost" href="https://github.com/bin8761" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn btn-ghost" href="https://bin8761.github.io/HUGO/" target="_blank" rel="noopener"><span lang="en">AWS internship report</span><span lang="vi">Báo cáo thực tập AWS</span> ↗</a>
+    </div>
+  </div>
+
+  <div class="hero-badge-wrap">
+    <div class="lanyard" aria-hidden="true"></div>
+    <div class="badge" data-tilt>
+      <div class="badge-glare" aria-hidden="true"></div>
+      <div class="badge-top">
+        <span class="badge-slot" aria-hidden="true"></span>
+        <span class="badge-org">BACKEND · ACCESS</span>
+        <span class="badge-live"><i></i>OPEN TO WORK</span>
+      </div>
+      <img class="badge-photo" src="assets/avatar.jpg" alt="Portrait of Le Huu Tri Anh" width="720" height="960">
+      <div class="badge-body">
+        <p class="badge-name">Lê Hữu Tri Anh</p>
+        <p class="badge-role">Backend Developer · Fresher</p>
+        <dl class="badge-meta">
+          <div><dt>STACK</dt><dd>Node.js · TS</dd></div>
+          <div><dt>CLOUD</dt><dd>AWS FCJ ’26</dd></div>
+          <div><dt>BASE</dt><dd>HCMC, VN</dd></div>
+        </dl>
+        <div class="barcode" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-foot">
+    <a href="mailto:anhnguyen8761@gmail.com">anhnguyen8761@gmail.com</a>
+    <span class="sep">·</span>
+    <a href="https://github.com/bin8761" target="_blank" rel="noopener">@bin8761</a>
+    <span class="sep">·</span>
+    <a href="https://www.linkedin.com/in/l%C3%AA-h%E1%BB%AFu-tri-anh-88884228a/" target="_blank" rel="noopener">LinkedIn</a>
+    <span class="sep">·</span>
+    <span lang="en">Ho Chi Minh City, Vietnam</span><span lang="vi">TP. Hồ Chí Minh</span>
+    <span class="scroll-hint" aria-hidden="true">SCROLL<i></i></span>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-label="Tech stack">
+  <div class="marquee-track">
+    <span>Node.js</span><span>TypeScript</span><span>Express</span><span>Prisma</span><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>BullMQ</span><span>NATS</span><span>Socket.IO</span><span>Docker</span><span>AWS</span><span>Jest</span><span>Zod</span><span>Prometheus</span>
+    <span>Node.js</span><span>TypeScript</span><span>Express</span><span>Prisma</span><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>BullMQ</span><span>NATS</span><span>Socket.IO</span><span>Docker</span><span>AWS</span><span>Jest</span><span>Zod</span><span>Prometheus</span>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <header class="sec-head">
+    <p class="sec-index">01 <span>/</span> <span lang="en">About</span><span lang="vi">Giới thiệu</span></p>
+    <h2 class="sec-title">
+      <span lang="en">Reliable by design,<br><em>documented by habit.</em></span>
+      <span lang="vi">Ổn định từ thiết kế,<br><em>tài liệu thành thói quen.</em></span>
+    </h2>
+  </header>
+
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>
+        <span lang="en">I'm a Backend Developer Fresher focused on <b>Node.js and TypeScript</b>. My projects are split into services that talk over REST, Socket.IO, message buses and job queues, backed by MySQL, PostgreSQL or MongoDB.</span>
+        <span lang="vi">Tôi là Backend Developer Fresher, tập trung vào <b>Node.js và TypeScript</b>. Các dự án của tôi được chia thành nhiều service giao tiếp qua REST, Socket.IO, message bus và job queue, phía sau là MySQL, PostgreSQL hoặc MongoDB.</span>
+      </p>
+      <p>
+        <span lang="en">At the <b>AWS First Cloud Journey</b> internship I learned how a full web system is deployed, monitored and presented on AWS — Amplify, API Gateway, Elastic Beanstalk, RDS, SES, CloudWatch.</span>
+        <span lang="vi">Tại kỳ thực tập <b>AWS First Cloud Journey</b>, tôi học cách một hệ thống web hoàn chỉnh được triển khai, giám sát và trình bày trên AWS — Amplify, API Gateway, Elastic Beanstalk, RDS, SES, CloudWatch.</span>
+      </p>
+      <ul class="principles">
+        <li><span class="p-no">01</span><span lang="en"><b>Design before code</b> — spec, technical design and task breakdown for every feature.</span><span lang="vi"><b>Thiết kế trước khi code</b> — spec, thiết kế kỹ thuật và chia task cho từng tính năng.</span></li>
+        <li><span class="p-no">02</span><span lang="en"><b>Fail safely</b> — retries, backoff, dead-letter queues, validation, rate limits.</span><span lang="vi"><b>Lỗi vẫn an toàn</b> — retry, backoff, dead-letter queue, validate, rate limit.</span></li>
+        <li><span class="p-no">03</span><span lang="en"><b>Observe everything</b> — structured logs, Prometheus metrics, contract tests.</span><span lang="vi"><b>Giám sát mọi thứ</b> — log có cấu trúc, metrics Prometheus, contract test.</span></li>
+      </ul>
+    </div>
+
+    <div class="terminal reveal" aria-label="Simulated request log of the CV pipeline">
+      <div class="term-bar">
+        <span class="dots"><i></i><i></i><i></i></span>
+        <span class="term-title">job-service — cv pipeline <em>(demo replay)</em></span>
+        <button class="term-replay" type="button" aria-label="Replay">↻</button>
+      </div>
+      <pre class="term-body" data-script='[
+        ["cmd","curl -X POST /api/candidate/cv -H \"Authorization: Bearer ••••\" -F file=@cv.pdf"],
+        ["ok","[auth]    RS256 access token verified · role=candidate"],
+        ["ok","[upload]  cv.pdf accepted · 412 KB · stored"],
+        ["info","[queue]   cvProcessingQueue ← job enqueued (concurrency 2)"],
+        ["info","[worker]  extracting text · OCR fallback ready"],
+        ["ok","[scan]    virus scan → clean"],
+        ["warn","[ai]      gemini timeout · retry 1/3 (exponential backoff)"],
+        ["ok","[ai]      CV analysed · skills, experience, feedback saved"],
+        ["ok","[event]   cv.processed → NATS · employer notified"],
+        ["res","HTTP/1.1 202 Accepted"]
+      ]'></pre>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat reveal"><p class="stat-num"><span data-count="3">0</span></p><p class="stat-label"><span lang="en">backend / full-stack projects</span><span lang="vi">dự án backend / full-stack</span></p><p class="stat-sub">Job Finder · SmartBadminton · Music</p></div>
+    <div class="stat reveal"><p class="stat-num"><span data-count="4">0</span></p><p class="stat-label"><span lang="en">microservices in Job Finder</span><span lang="vi">microservice trong Job Finder</span></p><p class="stat-sub">auth · job · profile · chat</p></div>
+    <div class="stat reveal"><p class="stat-num"><span data-count="3">0</span><small>×</small></p><p class="stat-label"><span lang="en">retries + dead-letter queue</span><span lang="vi">retry + dead-letter queue</span></p><p class="stat-sub">BullMQ · exponential backoff</p></div>
+    <div class="stat reveal"><p class="stat-num"><span data-count="12">0</span><small lang="en">wks</small><small lang="vi">tuần</small></p><p class="stat-label"><span lang="en">internship at AWS Vietnam</span><span lang="vi">thực tập tại AWS Việt Nam</span></p><p class="stat-sub">First Cloud AI Journey · 2026</p></div>
+  </div>
+</section>
+
+<!-- ============ WORK ============ -->
+<section class="section work" id="work">
+  <header class="sec-head row">
+    <div>
+      <p class="sec-index">02 <span>/</span> <span lang="en">Selected work</span><span lang="vi">Dự án tiêu biểu</span></p>
+      <h2 class="sec-title"><span lang="en">Systems I built</span><span lang="vi">Hệ thống tôi xây dựng</span></h2>
+    </div>
+    <div class="work-tabs" role="tablist">
+      <button type="button" role="tab" data-tab="0" class="active"><b>01</b> Job Finder</button>
+      <button type="button" role="tab" data-tab="1"><b>02</b> SmartBadminton</button>
+      <button type="button" role="tab" data-tab="2"><b>03</b> Music</button>
+    </div>
+  </header>
+
+  <div class="work-stage">
+    <div class="work-sticky">
+      <div class="projects">
+
+        <!-- PROJECT 1 -->
+        <article class="project active" data-i="0">
+          <div class="project-info">
+            <div class="p-tags">
+              <span class="chip chip-acc">01 / 03</span>
+              <span class="chip"><span lang="en">Major project</span><span lang="vi">Đồ án chuyên ngành</span></span>
+              <span class="chip">2025</span>
+            </div>
+            <h3>Job Finder</h3>
+            <p class="p-sub"><span lang="en">Cross-platform recruitment system (web &amp; mobile)</span><span lang="vi">Hệ thống tuyển dụng đa nền tảng (web &amp; mobile)</span></p>
+            <p class="p-role"><span lang="en">Role</span><span lang="vi">Vai trò</span>: <b>Backend Developer</b></p>
+            <div class="p-kpis">
+              <div><small>SERVICES</small><b>4</b></div>
+              <div><small>AUTH</small><b>RS256</b></div>
+              <div><small>QUEUE</small><b>BullMQ</b></div>
+            </div>
+            <ul class="p-points">
+              <li><span lang="en">Independent services for auth, jobs/CVs, profiles and chat, each owning its schema; events over <b>NATS</b>.</span><span lang="vi">Các service độc lập cho xác thực, việc làm/CV, hồ sơ và chat, mỗi service sở hữu schema riêng; sự kiện qua <b>NATS</b>.</span></li>
+              <li><span lang="en">Access + refresh tokens per device, email OTP, <b>RBAC</b> (candidate / employer / admin), rate limiting.</span><span lang="vi">Access + refresh token theo thiết bị, OTP email, <b>RBAC</b> (ứng viên / nhà tuyển dụng / admin), rate limiting.</span></li>
+              <li><span lang="en">Async CV pipeline: OCR → virus scan → <b>Gemini AI</b> analysis, 3 retries with backoff and a DLQ.</span><span lang="vi">Pipeline CV bất đồng bộ: OCR → quét virus → phân tích <b>Gemini AI</b>, 3 lần retry có backoff và DLQ.</span></li>
+              <li><span lang="en">Realtime chat with <b>Socket.IO + Redis adapter</b>; Pino logs and Prometheus metrics per service.</span><span lang="vi">Chat realtime với <b>Socket.IO + Redis adapter</b>; log Pino và metrics Prometheus cho từng service.</span></li>
+            </ul>
+            <div class="p-stack"><span>TypeScript</span><span>Express</span><span>Prisma</span><span>MySQL</span><span>MongoDB</span><span>Redis</span><span>BullMQ</span><span>NATS</span><span>Socket.IO</span><span>Jest</span></div>
+            <a class="p-link" href="https://github.com/bin8761/doanchuyennganh" target="_blank" rel="noopener"><span lang="en">Source code</span><span lang="vi">Mã nguồn</span> ↗</a>
+          </div>
+          <div class="diagram">
+            <p class="diagram-label"><span lang="en">Architecture · live flow</span><span lang="vi">Kiến trúc · luồng dữ liệu</span></p>
+            <svg viewBox="0 0 520 360" role="img" aria-label="Job Finder architecture">
+              <defs>
+                <path id="jf1" d="M110 180 C150 180 150 60 190 60"/>
+                <path id="jf2" d="M110 180 C150 180 150 140 190 140"/>
+                <path id="jf3" d="M110 180 C150 180 150 220 190 220"/>
+                <path id="jf4" d="M110 180 C150 180 150 300 190 300"/>
+                <path id="jf5" d="M310 60 C350 60 350 90 390 90"/>
+                <path id="jf6" d="M310 140 C350 140 350 90 390 90"/>
+                <path id="jf7" d="M310 220 C350 220 350 270 390 270"/>
+                <path id="jf8" d="M310 300 C350 300 350 180 390 180"/>
+              </defs>
+              <g class="wires">
+                <use href="#jf1"/><use href="#jf2"/><use href="#jf3"/><use href="#jf4"/>
+                <use href="#jf5"/><use href="#jf6"/><use href="#jf7"/><use href="#jf8"/>
+                <path class="bus" d="M250 30 V330"/>
+              </g>
+              <g class="nodes">
+                <g class="node n-client"><rect x="10" y="150" width="100" height="60" rx="10"/><text x="60" y="176">Web /</text><text x="60" y="194">Mobile</text></g>
+                <g class="node"><rect x="190" y="40" width="120" height="40" rx="8"/><text x="250" y="65">auth-service</text></g>
+                <g class="node"><rect x="190" y="120" width="120" height="40" rx="8"/><text x="250" y="145">job-service</text></g>
+                <g class="node"><rect x="190" y="200" width="120" height="40" rx="8"/><text x="250" y="225">profile-service</text></g>
+                <g class="node"><rect x="190" y="280" width="120" height="40" rx="8"/><text x="250" y="305">chat-service</text></g>
+                <g class="node n-store"><rect x="390" y="70" width="120" height="40" rx="8"/><text x="450" y="95">MySQL</text></g>
+                <g class="node n-store"><rect x="390" y="160" width="120" height="40" rx="8"/><text x="450" y="185">Redis · BullMQ</text></g>
+                <g class="node n-store"><rect x="390" y="250" width="120" height="40" rx="8"/><text x="450" y="275">MongoDB</text></g>
+                <text class="bus-label" x="258" y="20">NATS events</text>
+              </g>
+              <g class="packets">
+                <circle r="4"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#jf1"/></animateMotion></circle>
+                <circle r="4"><animateMotion dur="2.4s" begin=".6s" repeatCount="indefinite"><mpath href="#jf2"/></animateMotion></circle>
+                <circle r="4"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite"><mpath href="#jf3"/></animateMotion></circle>
+                <circle r="4"><animateMotion dur="2.4s" begin="1.8s" repeatCount="indefinite"><mpath href="#jf4"/></animateMotion></circle>
+                <circle class="pk2" r="3.5"><animateMotion dur="2s" begin=".3s" repeatCount="indefinite"><mpath href="#jf5"/></animateMotion></circle>
+                <circle class="pk2" r="3.5"><animateMotion dur="2s" begin="1s" repeatCount="indefinite"><mpath href="#jf6"/></animateMotion></circle>
+                <circle class="pk2" r="3.5"><animateMotion dur="2s" begin=".7s" repeatCount="indefinite"><mpath href="#jf7"/></animateMotion></circle>
+                <circle class="pk3" r="3.5"><animateMotion dur="2s" begin="1.4s" repeatCount="indefinite"><mpath href="#jf8"/></animateMotion></circle>
+              </g>
+            </svg>
+          </div>
+        </article>
+
+        <!-- PROJECT 2 -->
+        <article class="project" data-i="1">
+          <div class="project-info">
+            <div class="p-tags">
+              <span class="chip chip-acc">02 / 03</span>
+              <span class="chip"><span lang="en">Personal project</span><span lang="vi">Dự án cá nhân</span></span>
+              <span class="chip">2026</span>
+            </div>
+            <h3>SmartBadminton</h3>
+            <p class="p-sub"><span lang="en">Court booking &amp; payment API</span><span lang="vi">API đặt sân &amp; thanh toán</span></p>
+            <p class="p-role"><span lang="en">Role</span><span lang="vi">Vai trò</span>: <b>Backend Developer</b></p>
+            <div class="p-kpis">
+              <div><small>TIMEOUT</small><b>10 min</b></div>
+              <div><small>WEBHOOK</small><b>Signed</b></div>
+              <div><small>DB</small><b>Postgres</b></div>
+            </div>
+            <ul class="p-points">
+              <li><span lang="en">Available-court search with <b>Zod</b>-validated time windows and an indexed overlap query.</span><span lang="vi">Tìm sân trống với khung giờ validate bằng <b>Zod</b> và truy vấn chồng lấn có index.</span></li>
+              <li><span lang="en">Pluggable <b>PaymentProvider</b> interface + registry (MoMo sandbox, SePay QR) with webhook signature validation and server-side verify.</span><span lang="vi">Interface <b>PaymentProvider</b> + registry dạng plugin (MoMo sandbox, SePay QR), xác thực chữ ký webhook và verify phía server.</span></li>
+              <li><span lang="en">Unpaid bookings auto-expire after <b>10 minutes</b> via a dedicated BullMQ timeout worker.</span><span lang="vi">Đơn chưa thanh toán tự hết hạn sau <b>10 phút</b> nhờ worker timeout riêng trên BullMQ.</span></li>
+              <li><span lang="en">Spec → technical design → task breakdown per feature; OpenAPI with <b>contract tests</b>; Docker Compose.</span><span lang="vi">Spec → thiết kế kỹ thuật → chia task cho từng tính năng; OpenAPI kèm <b>contract test</b>; Docker Compose.</span></li>
+            </ul>
+            <div class="p-stack"><span>TypeScript</span><span>Express 5</span><span>Prisma</span><span>PostgreSQL</span><span>BullMQ</span><span>Redis</span><span>Zod</span><span>Helmet</span><span>Prometheus</span><span>Docker</span></div>
+            <a class="p-link" href="https://github.com/bin8761/SmartBadminton" target="_blank" rel="noopener"><span lang="en">Source code</span><span lang="vi">Mã nguồn</span> ↗</a>
+          </div>
+          <div class="diagram">
+            <p class="diagram-label"><span lang="en">Payment state machine</span><span lang="vi">Máy trạng thái thanh toán</span></p>
+            <svg viewBox="0 0 520 360" role="img" aria-label="SmartBadminton payment flow">
+              <defs>
+                <path id="sb1" d="M130 70 H200"/>
+                <path id="sb2" d="M320 70 H390"/>
+                <path id="sb3" d="M450 90 V160"/>
+                <path id="sb4" d="M390 180 H320"/>
+                <path id="sb5" d="M260 200 V260"/>
+                <path id="sb6" d="M70 90 C70 200 120 290 190 290"/>
+              </defs>
+              <g class="wires">
+                <use href="#sb1"/><use href="#sb2"/><use href="#sb3"/><use href="#sb4"/><use href="#sb5"/><use href="#sb6" class="wire-warn"/>
+              </g>
+              <g class="nodes">
+                <g class="node n-client"><rect x="10" y="50" width="120" height="40" rx="8"/><text x="70" y="75">PENDING_PAYMENT</text></g>
+                <g class="node"><rect x="200" y="50" width="120" height="40" rx="8"/><text x="260" y="75">PaymentProvider</text></g>
+                <g class="node n-store"><rect x="390" y="50" width="120" height="40" rx="8"/><text x="450" y="75">MoMo / SePay</text></g>
+                <g class="node"><rect x="390" y="160" width="120" height="40" rx="8"/><text x="450" y="185">webhook ✓ sig</text></g>
+                <g class="node"><rect x="200" y="160" width="120" height="40" rx="8"/><text x="260" y="185">verify</text></g>
+                <g class="node n-ok"><rect x="200" y="260" width="120" height="40" rx="8"/><text x="260" y="285">PAID</text></g>
+                <g class="node n-warn"><rect x="10" y="310" width="180" height="36" rx="8"/><text x="100" y="333">timeout worker → EXPIRED</text></g>
+                <text class="bus-label" x="80" y="200">10 min</text>
+              </g>
+              <g class="packets">
+                <circle r="4"><animateMotion dur="1.2s" repeatCount="indefinite"><mpath href="#sb1"/></animateMotion></circle>
+                <circle r="4"><animateMotion dur="1.2s" begin=".4s" repeatCount="indefinite"><mpath href="#sb2"/></animateMotion></circle>
+                <circle r="4"><animateMotion dur="1.2s" begin=".8s" repeatCount="indefinite"><mpath href="#sb3"/></animateMotion></circle>
+                <circle r="4"><animateMotion dur="1.2s" begin="1.2s" repeatCount="indefinite"><mpath href="#sb4"/></animateMotion></circle>
+                <circle class="pk2" r="4"><animateMotion dur="1.2s" begin="1.6s" repeatCount="indefinite"><mpath href="#sb5"/></animateMotion></circle>
+                <circle class="pk3" r="3.5"><animateMotion dur="3.6s" repeatCount="indefinite"><mpath href="#sb6"/></animateMotion></circle>
+              </g>
+            </svg>
+          </div>
+        </article>
+
+        <!-- PROJECT 3 -->
+        <article class="project" data-i="2">
+          <div class="project-info">
+            <div class="p-tags">
+              <span class="chip chip-acc">03 / 03</span>
+              <span class="chip"><span lang="en">Foundation project</span><span lang="vi">Đồ án cơ sở</span></span>
+              <span class="chip">2025</span>
+            </div>
+            <h3><span lang="en">Music Streaming</span><span lang="vi">Nghe nhạc trực tuyến</span></h3>
+            <p class="p-sub"><span lang="en">with audio-fingerprint plagiarism detection</span><span lang="vi">kèm phát hiện đạo nhạc bằng vân tay âm thanh</span></p>
+            <p class="p-role"><span lang="en">Type</span><span lang="vi">Loại</span>: <b><span lang="en">Microservices · audio processing</span><span lang="vi">Microservice · xử lý âm thanh</span></b></p>
+            <div class="p-kpis">
+              <div><small>SERVICES</small><b>Node + Py</b></div>
+              <div><small>MATCHING</small><b>DTW</b></div>
+              <div><small>AUDIO</small><b>FFmpeg</b></div>
+            </div>
+            <ul class="p-points">
+              <li><span lang="en">Node.js services behind an <b>API gateway</b> for users, music streaming and storage (Google Drive).</span><span lang="vi">Các service Node.js phía sau <b>API gateway</b> cho người dùng, phát nhạc và lưu trữ (Google Drive).</span></li>
+              <li><span lang="en">Python service fingerprints audio and compares songs with <b>DTW</b> to classify duplicate, remix, cover or original before upload.</span><span lang="vi">Service Python tạo vân tay âm thanh và so khớp bằng <b>DTW</b> để phân loại bản trùng, remix, cover hay bản gốc trước khi upload.</span></li>
+              <li><span lang="en">Background workers and a task queue offload heavy audio processing from the request path.</span><span lang="vi">Worker nền và task queue tách phần xử lý âm thanh nặng khỏi luồng request.</span></li>
+            </ul>
+            <div class="p-stack"><span>Node.js</span><span>Python</span><span>FFmpeg</span><span>MySQL</span><span>Redis</span><span>Docker</span><span>React</span></div>
+            <a class="p-link" href="https://github.com/bin8761/doancoso" target="_blank" rel="noopener"><span lang="en">Source code</span><span lang="vi">Mã nguồn</span> ↗</a>
+          </div>
+          <div class="diagram">
+            <p class="diagram-label"><span lang="en">Upload &amp; check flow</span><span lang="vi">Luồng upload &amp; kiểm tra</span></p>
+            <svg viewBox="0 0 520 360" role="img" aria-label="Music streaming architecture">
+              <defs>
+                <path id="ms1" d="M110 180 H170"/>
+                <path id="ms2" d="M290 180 C320 180 320 70 350 70"/>
+                <path id="ms3" d="M290 180 H350"/>
+                <path id="ms4" d="M290 180 C320 180 320 290 350 290"/>
+                <path id="ms5" d="M410 200 V270"/>
+              </defs>
+              <g class="wires">
+                <use href="#ms1"/><use href="#ms2"/><use href="#ms3"/><use href="#ms4"/><use href="#ms5"/>
+              </g>
+              <g class="nodes">
+                <g class="node n-client"><rect x="10" y="150" width="100" height="60" rx="10"/><text x="60" y="176">React</text><text x="60" y="194">client</text></g>
+                <g class="node"><rect x="170" y="160" width="120" height="40" rx="8"/><text x="230" y="185">API Gateway</text></g>
+                <g class="node"><rect x="350" y="50" width="120" height="40" rx="8"/><text x="410" y="75">user-service</text></g>
+                <g class="node"><rect x="350" y="160" width="120" height="40" rx="8"/><text x="410" y="185">music-service</text></g>
+                <g class="node n-store"><rect x="350" y="270" width="160" height="40" rx="8"/><text x="430" y="295">plagiarism (Python)</text></g>
+                <text class="bus-label" x="400" y="240" style="text-anchor:end">fingerprint · DTW</text>
+              </g>
+              <g class="packets">
+                <circle r="4"><animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#ms1"/></animateMotion></circle>
+                <circle r="4"><animateMotion dur="1.6s" begin=".5s" repeatCount="indefinite"><mpath href="#ms2"/></animateMotion></circle>
+                <circle r="4"><animateMotion dur="1.6s" begin=".9s" repeatCount="indefinite"><mpath href="#ms3"/></animateMotion></circle>
+                <circle class="pk2" r="4"><animateMotion dur="1.6s" begin="1.3s" repeatCount="indefinite"><mpath href="#ms4"/></animateMotion></circle>
+                <circle class="pk3" r="3.5"><animateMotion dur="1.4s" begin=".2s" repeatCount="indefinite"><mpath href="#ms5"/></animateMotion></circle>
+              </g>
+            </svg>
+          </div>
+        </article>
+
+      </div>
+      <div class="work-controls">
+        <p class="work-hint"><span class="mouse" aria-hidden="true"></span><span lang="en">Scroll over the card or use the arrows to switch projects</span><span lang="vi">Lăn chuột trên thẻ hoặc bấm mũi tên để đổi dự án</span></p>
+        <div class="work-progress"><span></span></div>
+        <div class="work-arrows">
+          <button type="button" class="w-prev" aria-label="Previous project">←</button>
+          <span class="w-count">01 / 03</span>
+          <button type="button" class="w-next" aria-label="Next project">→</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section skills-sec" id="skills">
+  <header class="sec-head">
+    <p class="sec-index">03 <span>/</span> <span lang="en">Skills</span><span lang="vi">Kỹ năng</span></p>
+    <h2 class="sec-title"><span lang="en">Technical stack</span><span lang="vi">Công nghệ sử dụng</span></h2>
+  </header>
+
+  <div class="stack-filter reveal" role="group" aria-label="Filter by project">
+    <p class="sf-label"><span lang="en">Highlight tech used in</span><span lang="vi">Làm nổi công nghệ dùng trong</span></p>
+    <button type="button" class="sf active" data-f="all"><span lang="en">All</span><span lang="vi">Tất cả</span></button>
+    <button type="button" class="sf" data-f="jf"><i class="dot-jf"></i>Job Finder</button>
+    <button type="button" class="sf" data-f="sb"><i class="dot-sb"></i>SmartBadminton</button>
+    <button type="button" class="sf" data-f="ms"><i class="dot-ms"></i>Music</button>
+    <button type="button" class="sf" data-f="aws"><i class="dot-aws"></i>AWS FCJ</button>
+  </div>
+  <div class="stack-groups" data-filter="all">
+    <article class="sg reveal" style="--c: var(--acc)">
+      <header class="sg-head"><span class="sg-icon">{ }</span><div><h3>Backend</h3><p><span lang="en">REST APIs, service boundaries, validation.</span><span lang="vi">REST API, phân tách service, validate dữ liệu.</span></p></div></header>
+      <ul class="logos">
+        <li class="logo" data-p="jf sb ms aws"><span class="logo-img"><img src="assets/icons/nodejs.svg" alt="" loading="lazy"></span><b>Node.js</b><span class="use"><i class="dot-jf"></i><i class="dot-sb"></i><i class="dot-ms"></i><i class="dot-aws"></i></span></li>
+        <li class="logo" data-p="jf sb"><span class="logo-img"><img src="assets/icons/typescript.svg" alt="" loading="lazy"></span><b>TypeScript</b><span class="use"><i class="dot-jf"></i><i class="dot-sb"></i></span></li>
+        <li class="logo" data-p="jf sb aws"><span class="logo-img"><img src="assets/icons/express.svg" alt="" loading="lazy"></span><b>Express</b><span class="use"><i class="dot-jf"></i><i class="dot-sb"></i><i class="dot-aws"></i></span></li>
+        <li class="logo" data-p=""><span class="logo-img"><img src="assets/icons/dotnet.svg" alt="" loading="lazy"></span><b>.NET Web API</b><span class="use"></span></li>
+        <li class="logo" data-p="ms"><span class="logo-img"><img src="assets/icons/python.svg" alt="" loading="lazy"></span><b>Python</b><span class="use"><i class="dot-ms"></i></span></li>
+      </ul>
+    </article>
+    <article class="sg reveal" style="--c: var(--amber)">
+      <header class="sg-head"><span class="sg-icon">⛁</span><div><h3><span lang="en">Data</span><span lang="vi">Dữ liệu</span></h3><p><span lang="en">Schema per service, migrations, indexed queries.</span><span lang="vi">Schema theo service, migration, truy vấn có index.</span></p></div></header>
+      <ul class="logos">
+        <li class="logo" data-p="jf ms aws"><span class="logo-img"><img src="assets/icons/mysql.svg" alt="" loading="lazy"></span><b>MySQL</b><span class="use"><i class="dot-jf"></i><i class="dot-ms"></i><i class="dot-aws"></i></span></li>
+        <li class="logo" data-p="sb"><span class="logo-img"><img src="assets/icons/postgresql.svg" alt="" loading="lazy"></span><b>PostgreSQL</b><span class="use"><i class="dot-sb"></i></span></li>
+        <li class="logo" data-p="jf"><span class="logo-img"><img src="assets/icons/mongodb.svg" alt="" loading="lazy"></span><b>MongoDB</b><span class="use"><i class="dot-jf"></i></span></li>
+        <li class="logo" data-p=""><span class="logo-img"><img src="assets/icons/sqlserver.svg" alt="" loading="lazy"></span><b>SQL Server</b><span class="use"></span></li>
+        <li class="logo" data-p="jf sb aws"><span class="logo-img"><img src="assets/icons/prisma.svg" alt="" loading="lazy"></span><b>Prisma</b><span class="use"><i class="dot-jf"></i><i class="dot-sb"></i><i class="dot-aws"></i></span></li>
+      </ul>
+    </article>
+    <article class="sg reveal" style="--c: var(--violet)">
+      <header class="sg-head"><span class="sg-icon">⇄</span><div><h3><span lang="en">Async &amp; realtime</span><span lang="vi">Bất đồng bộ &amp; realtime</span></h3><p><span lang="en">Queues with retry / backoff / DLQ, event bus, websockets.</span><span lang="vi">Hàng đợi có retry / backoff / DLQ, event bus, websocket.</span></p></div></header>
+      <ul class="logos">
+        <li class="logo" data-p="jf sb ms"><span class="logo-img"><img src="assets/icons/redis.svg" alt="" loading="lazy"></span><b>Redis</b><span class="use"><i class="dot-jf"></i><i class="dot-sb"></i><i class="dot-ms"></i></span></li>
+        <li class="logo" data-p="jf sb"><span class="logo-img mono">MQ</span><b>BullMQ</b><span class="use"><i class="dot-jf"></i><i class="dot-sb"></i></span></li>
+        <li class="logo" data-p="jf"><span class="logo-img"><img src="assets/icons/nats.svg" alt="" loading="lazy"></span><b>NATS</b><span class="use"><i class="dot-jf"></i></span></li>
+        <li class="logo" data-p="jf"><span class="logo-img"><img src="assets/icons/socketio.svg" alt="" loading="lazy"></span><b>Socket.IO</b><span class="use"><i class="dot-jf"></i></span></li>
+      </ul>
+    </article>
+    <article class="sg reveal" style="--c: var(--rose)">
+      <header class="sg-head"><span class="sg-icon">⚿</span><div><h3><span lang="en">Security</span><span lang="vi">Bảo mật</span></h3><p><span lang="en">Token rotation, role guards, signed webhooks.</span><span lang="vi">Xoay vòng token, phân quyền, webhook có chữ ký.</span></p></div></header>
+      <ul class="logos">
+        <li class="logo" data-p="jf sb aws"><span class="logo-img"><img src="assets/icons/jwt.svg" alt="" loading="lazy"></span><b>JWT</b><span class="use"><i class="dot-jf"></i><i class="dot-sb"></i><i class="dot-aws"></i></span></li>
+        <li class="logo" data-p="jf sb"><span class="logo-img"><img src="assets/icons/zod.svg" alt="" loading="lazy"></span><b>Zod</b><span class="use"><i class="dot-jf"></i><i class="dot-sb"></i></span></li>
+        <li class="logo" data-p="sb"><span class="logo-img mono">H</span><b>Helmet</b><span class="use"><i class="dot-sb"></i></span></li>
+      </ul>
+      <p class="sg-also">RS256 · refresh tokens · RBAC · rate limiting · OAuth</p>
+    </article>
+    <article class="sg reveal" style="--c: var(--sky)">
+      <header class="sg-head"><span class="sg-icon">☁</span><div><h3>Cloud &amp; DevOps</h3><p><span lang="en">AWS deployment, containers, metrics.</span><span lang="vi">Triển khai AWS, container, metrics.</span></p></div></header>
+      <ul class="logos">
+        <li class="logo" data-p="aws"><span class="logo-img"><img src="assets/icons/aws.svg" alt="" loading="lazy"></span><b>AWS</b><span class="use"><i class="dot-aws"></i></span></li>
+        <li class="logo" data-p="jf sb ms"><span class="logo-img"><img src="assets/icons/docker.svg" alt="" loading="lazy"></span><b>Docker</b><span class="use"><i class="dot-jf"></i><i class="dot-sb"></i><i class="dot-ms"></i></span></li>
+        <li class="logo" data-p="jf sb"><span class="logo-img"><img src="assets/icons/prometheus.svg" alt="" loading="lazy"></span><b>Prometheus</b><span class="use"><i class="dot-jf"></i><i class="dot-sb"></i></span></li>
+        <li class="logo" data-p="ms"><span class="logo-img"><img src="assets/icons/ffmpeg.svg" alt="" loading="lazy"></span><b>FFmpeg</b><span class="use"><i class="dot-ms"></i></span></li>
+      </ul>
+      <p class="sg-also">AWS: Amplify · API Gateway · Elastic Beanstalk · RDS · SES · CloudWatch</p>
+    </article>
+    <article class="sg reveal" style="--c: var(--lime)">
+      <header class="sg-head"><span class="sg-icon">✓</span><div><h3><span lang="en">Testing &amp; API docs</span><span lang="vi">Kiểm thử &amp; tài liệu API</span></h3><p><span lang="en">Unit, integration and contract tests.</span><span lang="vi">Unit, integration và contract test.</span></p></div></header>
+      <ul class="logos">
+        <li class="logo" data-p="jf"><span class="logo-img"><img src="assets/icons/jest.svg" alt="" loading="lazy"></span><b>Jest</b><span class="use"><i class="dot-jf"></i></span></li>
+        <li class="logo" data-p="jf sb"><span class="logo-img"><img src="assets/icons/postman.svg" alt="" loading="lazy"></span><b>Postman</b><span class="use"><i class="dot-jf"></i><i class="dot-sb"></i></span></li>
+        <li class="logo" data-p="jf sb"><span class="logo-img"><img src="assets/icons/openapi.svg" alt="" loading="lazy"></span><b>OpenAPI</b><span class="use"><i class="dot-jf"></i><i class="dot-sb"></i></span></li>
+      </ul>
+      <p class="sg-also">Supertest · contract tests</p>
+    </article>
+    <article class="sg reveal" style="--c: var(--muted)">
+      <header class="sg-head"><span class="sg-icon">◧</span><div><h3>Frontend</h3><p><span lang="en">Enough to ship the UI my APIs serve.</span><span lang="vi">Đủ để làm giao diện cho API của mình.</span></p></div></header>
+      <ul class="logos">
+        <li class="logo" data-p="jf ms aws"><span class="logo-img"><img src="assets/icons/react.svg" alt="" loading="lazy"></span><b>React</b><span class="use"><i class="dot-jf"></i><i class="dot-ms"></i><i class="dot-aws"></i></span></li>
+        <li class="logo" data-p="jf aws"><span class="logo-img"><img src="assets/icons/vite.svg" alt="" loading="lazy"></span><b>Vite</b><span class="use"><i class="dot-jf"></i><i class="dot-aws"></i></span></li>
+        <li class="logo" data-p="jf"><span class="logo-img"><img src="assets/icons/tailwind.svg" alt="" loading="lazy"></span><b>Tailwind</b><span class="use"><i class="dot-jf"></i></span></li>
+        <li class="logo" data-p="jf"><span class="logo-img mono">Zu</span><b>Zustand</b><span class="use"><i class="dot-jf"></i></span></li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section" id="experience">
+  <header class="sec-head">
+    <p class="sec-index">04 <span>/</span> <span lang="en">Experience</span><span lang="vi">Kinh nghiệm</span></p>
+    <h2 class="sec-title"><span lang="en">Experience &amp; education</span><span lang="vi">Kinh nghiệm &amp; học vấn</span></h2>
+  </header>
+
+  <div class="exp">
+    <article class="dossier reveal">
+      <div class="dossier-head">
+        <div class="d-chips">
+          <span class="chip chip-amber">INTERNSHIP</span>
+          <span class="chip chip-dark">04/2026 – 07/2026</span>
+          <span class="chip chip-dark">Ho Chi Minh City</span>
+        </div>
+        <h3>AMAZON WEB SERVICES VIETNAM</h3>
+        <p class="d-role">FCJ Cloud Intern · First Cloud AI Journey</p>
+        <p class="d-impact">⚡ <span lang="en">Project: EAM Workspace — enterprise asset management, deployed on AWS</span><span lang="vi">Dự án: EAM Workspace — quản lý tài sản doanh nghiệp, triển khai trên AWS</span></p>
+        <span class="d-bignum" aria-hidden="true">AWS</span>
+      </div>
+      <div class="dossier-body">
+        <ol class="d-list">
+          <li><span class="n">01</span><span lang="en">Team of 5 building <b>EAM Workspace</b> (React, Node.js/Express, Prisma, MySQL); responsible for the frontend.</span><span lang="vi">Nhóm 5 người xây dựng <b>EAM Workspace</b> (React, Node.js/Express, Prisma, MySQL); phụ trách frontend.</span></li>
+          <li><span class="n">02</span><span lang="en">Wrote the deployment workshop: <b>Amplify → API Gateway → Elastic Beanstalk → RDS MySQL</b>, SES for OTP email, CloudWatch for logs.</span><span lang="vi">Viết workshop triển khai: <b>Amplify → API Gateway → Elastic Beanstalk → RDS MySQL</b>, SES gửi OTP, CloudWatch ghi log.</span></li>
+          <li><span class="n">03</span><span lang="en">12-week worklog across IAM, VPC, compute, RDS, S3/CloudFront, CI/CD and security services.</span><span lang="vi">Worklog 12 tuần về IAM, VPC, compute, RDS, S3/CloudFront, CI/CD và dịch vụ bảo mật.</span></li>
+        </ol>
+        <div class="d-foot">
+          <div class="p-stack"><span>AWS Amplify</span><span>API Gateway</span><span>Elastic Beanstalk</span><span>RDS</span><span>SES</span><span>CloudWatch</span></div>
+          <a class="p-link" href="https://bin8761.github.io/HUGO/" target="_blank" rel="noopener"><span lang="en">Full report</span><span lang="vi">Xem báo cáo</span> ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <div class="exp-side">
+      <article class="side-card reveal">
+        <p class="side-kicker"><span lang="en">EDUCATION</span><span lang="vi">HỌC VẤN</span> · 2022 – 2026</p>
+        <h3>HUTECH University</h3>
+        <p><span lang="en">Information Technology — Software Engineering</span><span lang="vi">Công nghệ Thông tin — Chuyên ngành Công nghệ Phần mềm</span></p>
+      </article>
+      <article class="side-card reveal">
+        <p class="side-kicker"><span lang="en">EVENTS</span><span lang="vi">SỰ KIỆN</span> · 2026</p>
+        <ul class="events">
+          <li><b>06/06</b> AWS First Cloud Journey Community Day</li>
+          <li><b>27/06</b> FCAJ Community Day — AI Agents, DevOps</li>
+          <li><b>·</b> AWS &amp; Swinburne Cloud Computing Study Tour</li>
+        </ul>
+      </article>
+      <article class="side-card reveal">
+        <p class="side-kicker"><span lang="en">AWARD</span><span lang="vi">GIẢI THƯỞNG</span> · 2025</p>
+        <p><span lang="en">Certificate of participation — HUTECH IT Got Talent 2025</span><span lang="vi">Chứng nhận tham gia HUTECH IT Got Talent 2025</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+  <div class="contact-wrap">
+    <div class="contact-copy">
+      <p class="sec-index">05 <span>/</span> <span lang="en">Contact</span><span lang="vi">Liên hệ</span></p>
+      <p class="avail"><i></i><span lang="en">Available for Backend / Full-stack Fresher roles</span><span lang="vi">Sẵn sàng cho vị trí Backend / Full-stack Fresher</span></p>
+      <h2 class="contact-title"><span lang="en">Let's build something <em>reliable.</em></span><span lang="vi">Cùng xây dựng hệ thống <em>đáng tin cậy.</em></span></h2>
+      <p class="contact-note"><span lang="en">The fastest way to reach me is email.</span><span lang="vi">Cách nhanh nhất để liên hệ là email.</span></p>
+    </div>
+
+    <ul class="contact-cards">
+      <li>
+        <small>EMAIL</small>
+        <a href="mailto:anhnguyen8761@gmail.com">anhnguyen8761@gmail.com</a>
+        <button type="button" class="copy" data-copy="anhnguyen8761@gmail.com"><span lang="en">Copy</span><span lang="vi">Chép</span></button>
+      </li>
+      <li>
+        <small><span lang="en">PHONE / ZALO</span><span lang="vi">ĐIỆN THOẠI / ZALO</span></small>
+        <a href="tel:+84363478412">(+84) 363 478 412</a>
+        <button type="button" class="copy" data-copy="+84363478412"><span lang="en">Copy</span><span lang="vi">Chép</span></button>
+      </li>
+      <li>
+        <small>LINKEDIN</small>
+        <a href="https://www.linkedin.com/in/l%C3%AA-h%E1%BB%AFu-tri-anh-88884228a/" target="_blank" rel="noopener">in/lê-hữu-tri-anh ↗</a>
+      </li>
+      <li>
+        <small>GITHUB</small>
+        <a href="https://github.com/bin8761" target="_blank" rel="noopener">github.com/bin8761 ↗</a>
+      </li>
+      <li>
+        <small><span lang="en">LOCATION</span><span lang="vi">KHU VỰC</span></small>
+        <span class="cc-text"><span lang="en">Ho Chi Minh City, Vietnam</span><span lang="vi">TP. Hồ Chí Minh, Việt Nam</span></span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <span>© 2026 Lê Hữu Tri Anh</span>
+  <a href="#top"><span lang="en">Back to top</span><span lang="vi">Lên đầu trang</span> ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
